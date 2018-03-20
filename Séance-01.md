@@ -6,6 +6,8 @@
 - Rédaction de la PageNote "Séance 01 - 20/03/2018" par _Pierre Cry_.
 - Première représentation schématique sur "LibreOffice Draw" par _Matthias Ambroise_ et _Pierre Cry_.
 
+![Schéma 01](https://image.noelshack.com/fichiers/2018/12/2/1521540105-schema01.png)
+
 ## Interface graphique :
 * `JavaFX` -> Apprentissage. :+1: 
 * `AWT` -> Simple mais limité. :-1: 
