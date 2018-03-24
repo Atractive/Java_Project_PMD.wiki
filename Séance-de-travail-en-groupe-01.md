@@ -52,6 +52,6 @@ l'utilisateur) comme par exemple résolution, le nom, l'extension, la date ....
 	* Océan
 	* Photo perso
 1. Trier une liste d'image en fonction d'un certain critère (résolution, poids, nombre d'étoiles, nom (alphabétiquement), favoris ou non).
-1. A compléter au fur et à mesure.....
+Cette liste pourra être modifié au fur et à mesure de l'avancée du projet.
 	
 	
