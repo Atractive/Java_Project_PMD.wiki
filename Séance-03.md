@@ -1,7 +1,6 @@
 # Séance 03 - 30/03/2018
 
 * Rédaction de la PageNote "Séance 03 - 30/03/2018" par _Ortiz Diégo_ et _Pierre Cry_.
-* Mise à jour de "Feuille d'aide JavaFx" par _Ortiz Diégo_ .
 
 > ## Interface Graphique (Pierre Cry)
 * Exploration de la gestion de **group** et de sous **group** en placement absolue. (ABANDON !!!!) 👎 
