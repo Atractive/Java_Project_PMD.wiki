@@ -14,7 +14,7 @@ Cette méthode n'est pas obligatoire dans le cas où le programme est lancé dep
 Le langage FXML est le nouveau langage basé sur XML utilisé par JavaFX pour permettre de découpler le design des interfaces graphiques du code qui les manipule et les contrôle.
 
 > ## Scene Builder
-Il s'agit d'une application que l'on peut ajouter à notre IDE qui nous permet de concevoir l'interface de l'application le tout en suivant le modèle **MVC**. 
+Il s'agit d'une application que l'on peut ajouter à notre IDE qui nous permet de concevoir l'interface de l'application le tout en suivant le modèle **MVC**.
 Ajouter Scene Builder à Eclipse :
 - https://www.youtube.com/watch?v=2j-e1CHsqsE
 Liens utiles pour débuter : 
