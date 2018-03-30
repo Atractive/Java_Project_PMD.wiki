@@ -1,4 +1,4 @@
-> ## **Stage **
+> ## ** Stage **
 Permet de définir la taille et le titre de la fenêtre. Il est l'équivalent à la **Frame** avec `Swing` et `Awt`
 
 > ## **Scene**
