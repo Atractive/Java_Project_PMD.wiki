@@ -1,5 +1,5 @@
-Élément de tri / classement. d
+Feuille wiki "Élément de tri / classement." d
 
-MAJ Feuille d'aide JavaFX.  d
+MAJ wiki "Feuille d'aide JavaFX."  d
 
-Class Couleur dominante. d
+On peut désormais récupérer la couleur dominante d'une image depuis une palette. d
