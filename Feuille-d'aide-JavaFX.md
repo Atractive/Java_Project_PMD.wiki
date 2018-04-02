@@ -16,14 +16,12 @@ Le langage FXML est le nouveau langage basé sur XML utilisé par JavaFX pour pe
 # **Scene Builder**
 Il s'agit d'une application que l'on peut ajouter à notre IDE qui nous permet de concevoir l'interface de l'application le tout en suivant le modèle **MVC**.
 
-
 Ajouter Scene Builder à Eclipse :
 - https://www.youtube.com/watch?v=2j-e1CHsqsE 
-
-
-
 
 Liens utiles pour débuter : 
 - http://code.makery.ch/library/javafx-8-tutorial/fr/part1/
 - https://o7planning.org/fr/10623/tutoriel-javafx-pour-les-debutants#a2746282
 
+# **Constructeur Initialize**
+Utilisé quand on veut interagir avec les éléments injectés dans le FXML. La méthode `initialize()` qui sera invoquée au chargement du FXML après l'injection des ressources du FXML dans le contrôleur. 
