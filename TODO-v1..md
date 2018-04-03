@@ -1,5 +1,9 @@
 # **TODO:**
 
+### **BUGS**
+
+* quelques trous dans l'affichage mode galerie.
+
 ### **Implémentation**
 
 1. Vue simple / Vue grid / Transition entre les deux (1 sur 3)
