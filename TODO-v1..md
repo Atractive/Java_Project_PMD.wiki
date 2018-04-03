@@ -16,7 +16,7 @@ Caractéristiques linéaires:
 - `Queue à priorité` pour les attributs linéaires
 - `Recherche Dichotomique` pour les recherches de type prédicats 
 Recherche de présence simple dans le cas d'une recherche multicritères binaire x linéaire 
-
+* bouton ajout / suppression image 
 ***
 
 ### **Wiki**
