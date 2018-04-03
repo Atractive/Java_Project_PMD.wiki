@@ -2,7 +2,7 @@
 
 ### **Implémentation**
 
-1. Vue simple / Vue grid / Transition entre les deux
+1. Vue simple / Vue grid / Transition entre les deux (1 sur 3)
 2. Objet `ImagePerso `et `Caractéristiques `(utilisation d'un dictionnaire pour les `Caractéristiques` ?)
 3. Fonction de recherche : 
      Caractéristiques binaires: 
