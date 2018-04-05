@@ -24,7 +24,7 @@
       * Ajouter une couleur de fond
 
 * **Modèle**
-   * Créer notre propre class Image qui contiendra les différentes métadonnées.
+   * Créer notre propre `class` Image qui contiendra les différentes métadonnées.
 
 Ordre de difficulté (du plus simple au plus difficile)
 1. Style 
