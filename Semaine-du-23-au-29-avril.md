@@ -7,3 +7,5 @@
 
 # Ce qu'il reste à faire
 * Mise en place des algorithmes de tri
+* Ajout de la fonctionnalité de l'ajout et de la suppression multiple
+* Mise en place de la forme finale de l'application
